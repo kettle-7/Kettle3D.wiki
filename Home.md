@@ -8,4 +8,4 @@ Kettle3D uses a concept of blocks to build things, and you can toggle an option 
 Kettle3D is a sandbox construction game made primarily in Python. It also use Tcl and Batch, and the rendering engine uses Panda3D with OpenGL and was programmed using C++.
 
 ## The place to find out everything about Kettle3D
-Kettle3D is currently in the early stages of developement. You can view the source code [here.](https://github.com/Kettle3D/Kettle3D) You can view the installation instructions in README.md.
+Kettle3D is currently in the early stages of developement. You can view the source code [here.](https://github.com/Kettle3D/Kettle3D) You can view the installation instructions in [README.MD](https://github.com/Kettle3D/Kettle3D/blob/master/README.md).
