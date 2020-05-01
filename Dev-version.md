@@ -13,4 +13,4 @@ Development versions are named like thus: <year released>-<month released><build
 
 [d20-04 build A](https://github.com/Kettle3D/Kettle3D/wiki/Dev-Version-20.04-build-A) (April 2020)
 
-d20-05 build A (May 2020, in development)
+[d20-05 build A](https://github.com/Kettle3D/Kettle3D/wiki/Dev-Version-20.05-build-A) (May 2020, in development)
