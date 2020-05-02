@@ -8,3 +8,6 @@ Build A introduced [concrete](https://github.com/Kettle3D/Kettle3D/wiki/Concrete
 **Technical Features in Build A**
 
 Build A introduced the world, chunk and block libraries, as well as the first use of the 3D rendering engine, Panda.
+
+## Related Pages
+[Kettle3D version history](https://github.com/Kettle3D/Kettle3D/wiki/Version-History#version-history)
