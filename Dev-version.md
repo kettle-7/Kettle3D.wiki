@@ -5,7 +5,7 @@ Please report any bugs [here.](https://github.com/Kettle3D/Kettle3D/issues)
 
 To play a development version, click 'PLAY' in the launcher and under 'Development Versions' there will be a list of dev versions that aren't deprecated or declared as stable.
 
-Development versions are named like thus: <year released>-<month released><build name(if any).> A build name is a single letter used to refer to a specific version if more than one were released that month.
+Development versions are named like thus: \<year released\>-\<month released\>\<build name(if any).\> A build name is a single letter used to refer to a specific version if more than one were released that month.
 
 ## Kettle3D version history
 
