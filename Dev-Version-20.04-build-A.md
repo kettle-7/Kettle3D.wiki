@@ -6,3 +6,6 @@ This version was part of the Kettle3D launcher test, made to test the launcher.
 When you open this version, the following is printed to the command line:
 `Kettle3D development version d20-04 build A launched.`
 This version will soon be removed.
+
+## Related Pages
+[Kettle3D version history](https://github.com/Kettle3D/Kettle3D/wiki/Version-History#version-history)
