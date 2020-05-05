@@ -1,3 +1,4 @@
+> **NOTE: This version is deprecated, and can no longer be launched.**
 # Dev Version 20.04 build A
 This was the first [dev version](https://github.com/Kettle3D/Kettle3D/wiki/Dev-version/) of Kettle3D, released on the 27th of April 2020. It was made to test the launcher's ability to import version files, and this it did.
 
