@@ -1,14 +1,10 @@
 # Kettle3D Technical features
 This page contains an alphabetical list of all libraries and technical features in Kettle3D.
-# Contents
-[`block`](https://github.com/Kettle3D/Kettle3D/wiki/technical#block)
-
-[`chunk`](https://github.com/Kettle3D/Kettle3D/wiki/technical#chunk)
-
-[`gherkin`](https://github.com/Kettle3D/Kettle3D/wiki/technical#gherkin)
-
-[`hostworldsonlan`](https://github.com/Kettle3D/Kettle3D/wiki/technical#hostworldsonlan)
-
+## Contents
+[`block`](https://github.com/Kettle3D/Kettle3D/wiki/technical#block)  
+[`chunk`](https://github.com/Kettle3D/Kettle3D/wiki/technical#chunk)  
+[`gherkin`](https://github.com/Kettle3D/Kettle3D/wiki/technical#gherkin)  
+[`hostworldsonlan`](https://github.com/Kettle3D/Kettle3D/wiki/technical#hostworldsonlan)  
 [`world`](https://github.com/Kettle3D/Kettle3D/wiki/technical#world)
 
 # Block
