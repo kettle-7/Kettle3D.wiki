@@ -5,4 +5,4 @@
 [Stone](https://github.com/Kettle3D/Kettle3D/wiki/Stone)  
 [Dirt](https://github.com/Kettle3D/Kettle3D/wiki/Dirt)  
 [Grass](https://github.com/Kettle3D/Kettle3D/wiki/Grass)  
-[Block of Kettle3D](https://github.com/Kettle3D/Kettle3D/wiki/Joke_Block)
+[Block of Kettle3D](https://github.com/Kettle3D/Kettle3D/wiki/Block-of-Kettle3D)
