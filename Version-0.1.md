@@ -13,4 +13,4 @@ Five blocks have been added:
  - [Concrete](https://github.com/Kettle3D/Kettle3D/wiki/Concrete)
  - [Stone](https://github.com/Kettle3D/Kettle3D/wiki/Stone)
  - [Dirt](https://github.com/Kettle3D/Kettle3D/wiki/Dirt)
- - ["Block of Kettle3D"](https://github.com/Kettle3D/Kettle3D/wiki/Joke_Block)
+ - ["Block of Kettle3D"](https://github.com/Kettle3D/Kettle3D/wiki/Block-of-Kettle3D)
