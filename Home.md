@@ -10,5 +10,5 @@ Kettle3D is made in Unity, and it also has some C# code to go with it. Most of t
 ## The place to find out everything about Kettle3D
 Kettle3D is currently in the early stages of developement. You can view the source code [here.](https://github.com/Kettle3D/Kettle3D) You can view the installation instructions on the [official Kettle3D website](https://kettle3d.github.io).
 
-![The first Kettle3D structure](https://github.com/Kettle3D/Kettle3D/blob/C%23/assets/the%20first%20Kettle3D%20building!.png?raw=true)
-The first Kettle3D structure
+![A house I built in Kettle3D](https://github.com/Kettle3D/Kettle3D/blob/C%23/assets/another%20house.png?raw=true)
+A house I built in Kettle3D
