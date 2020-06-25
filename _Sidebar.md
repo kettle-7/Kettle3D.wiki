@@ -7,3 +7,4 @@
 [Grass](https://github.com/Kettle3D/Kettle3D/wiki/Grass#Grass)  
 [Block of Kettle3D](https://github.com/Kettle3D/Kettle3D/wiki/Block-of-Kettle3D#Block-of-Kettle3D)  
 [Bricks](https://github.com/Kettle3D/Kettle3D/wiki/Bricks#Bricks)
+[Sands](https://github.com/Kettle3D/Kettle3D/wiki/sand)
