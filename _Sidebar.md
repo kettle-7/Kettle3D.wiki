@@ -8,3 +8,4 @@
 [Block of Kettle3D](https://github.com/Kettle3D/Kettle3D/wiki/Block-of-Kettle3D#Block-of-Kettle3D)  
 [Bricks](https://github.com/Kettle3D/Kettle3D/wiki/Bricks#Bricks)
 [Sands](https://github.com/Kettle3D/Kettle3D/wiki/sand#sand)
+[stone bricks](https://github.com/Kettle3D/Kettle3D/wiki/stone-bricks3stone-bricks)
